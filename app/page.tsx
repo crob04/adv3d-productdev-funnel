@@ -73,6 +73,26 @@ export default function HomePage() {
             </div>
           </div>
         </section>
+        <section className="section light split-section model-section" aria-labelledby="model-title">
+          <div className="shell model-grid">
+            <div>
+              <p className="eyebrow">Biomedical application</p>
+              <h2 id="model-title">Anatomical models for planning and education.</h2>
+              <p className="body-text">A physical model can help teams discuss complex anatomy. Using different colors for bone and vessels makes the structures easier to distinguish.</p>
+            </div>
+            <figure className="model-figure">
+              <Image
+                className="model-image"
+                src="/medical-surgical-planning-model.webp"
+                alt="Skull model with red and blue vessels visible inside the cranial cavity"
+                width={1440}
+                height={960}
+                sizes="(max-width: 360px) calc(100vw - 24px), (max-width: 760px) calc(100vw - 40px), (max-width: 1240px) 53vw, 650px"
+              />
+              <figcaption>Concept illustration of a 3D-printed surgical planning model.</figcaption>
+            </figure>
+          </div>
+        </section>
         <section className="section light split-section" aria-labelledby="intake-title">
           <div className="shell intake-grid">
             <div>

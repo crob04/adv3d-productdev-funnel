@@ -56,6 +56,11 @@ nav a:not(.button):hover { text-decoration: underline; text-underline-offset: .2
 .stage-grid article p:not(.stage-num), .body-text, .checklist { color: var(--text); margin: 0; }
 .stage-num { margin: 0 0 1rem; color: #88400b; }
 .split-section { border-top: 1px solid var(--line); }
+.model-section { background: #ebeae4; }
+.model-grid { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); align-items: center; gap: clamp(1.5rem, 5vw, 4rem); }
+.model-figure { min-width: 0; margin: 0; border: 1px solid var(--line); background: #fff; }
+.model-image { display: block; width: 100%; height: auto; }
+.model-figure figcaption { padding: .75rem 1rem; color: var(--subtle); font-size: .875rem; }
 .intake-grid { display: grid; grid-template-columns: 1fr 1.13fr; gap: clamp(1.5rem, 7vw, 7rem); }
 .body-text, .closer p { max-width: 44ch; }
 .text-link { display: inline-block; margin-top: 1.3rem; text-decoration: underline; text-decoration-thickness: .12em; text-underline-offset: .24em; font-weight: 650; }
@@ -72,7 +77,7 @@ footer p { font-size: .92rem; }
 .skip-link:focus { transform: none; }
 @media (max-width: 760px) {
   .site-header .wide-link { display: none; }
-  .hero-layout, .stage-grid, .intake-grid { grid-template-columns: minmax(0, 1fr); }
+  .hero-layout, .stage-grid, .model-grid, .intake-grid { grid-template-columns: minmax(0, 1fr); }
   .hero { padding-top: 2.75rem; }
   .footer-inner { align-items: flex-start; flex-direction: column; }
   .footer-inner nav { flex-wrap: wrap; gap: .75rem 1.3rem; }
