@@ -39,12 +39,23 @@ export default function HomePage() {
               </div>
               <p className="intake-note">Start with a non-confidential project summary. Don’t upload patient information or confidential designs through the general contact form.</p>
             </div>
-            <aside className="hero-panel" aria-label="Development stages">
-              <p className="panel-label">Development path</p>
-              <ol>
-                {phases.map((phase) => <li key={phase.number}><span>{phase.number}</span>{phase.title}</li>)}
-              </ol>
-            </aside>
+            <div className="hero-media">
+              <Image
+                className="hero-image"
+                src="/medical-hero-printed-forms.webp"
+                alt="Three black printed forms with ribbed, mesh, and honeycomb surfaces"
+                width={900}
+                height={560}
+                sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 1240px) 43vw, 510px"
+                preload
+              />
+              <aside className="hero-panel" aria-label="Development stages">
+                <p className="panel-label">Development path</p>
+                <ol>
+                  {phases.map((phase) => <li key={phase.number}><span>{phase.number}</span>{phase.title}</li>)}
+                </ol>
+              </aside>
+            </div>
           </div>
         </section>
         <section className="section light" id="development" aria-labelledby="stages-title">
@@ -60,6 +71,26 @@ export default function HomePage() {
                 </article>
               ))}
             </div>
+          </div>
+        </section>
+        <section className="section light split-section model-section" aria-labelledby="model-title">
+          <div className="shell model-grid">
+            <div>
+              <p className="eyebrow">Biomedical application</p>
+              <h2 id="model-title">Anatomical models for planning and education.</h2>
+              <p className="body-text">A physical model can help teams discuss complex anatomy. Using different colors for bone and vessels makes the structures easier to distinguish.</p>
+            </div>
+            <figure className="model-figure">
+              <Image
+                className="model-image"
+                src="/medical-surgical-planning-model.webp"
+                alt="Skull model with red and blue vessels visible inside the cranial cavity"
+                width={1440}
+                height={960}
+                sizes="(max-width: 360px) calc(100vw - 24px), (max-width: 760px) calc(100vw - 40px), (max-width: 1240px) 53vw, 650px"
+              />
+              <figcaption>Concept illustration of a 3D-printed surgical planning model.</figcaption>
+            </figure>
           </div>
         </section>
         <section className="section light split-section" aria-labelledby="intake-title">
