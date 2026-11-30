@@ -39,12 +39,23 @@ export default function HomePage() {
               </div>
               <p className="intake-note">Start with a non-confidential project summary. Don’t upload patient information or confidential designs through the general contact form.</p>
             </div>
-            <aside className="hero-panel" aria-label="Development stages">
-              <p className="panel-label">Development path</p>
-              <ol>
-                {phases.map((phase) => <li key={phase.number}><span>{phase.number}</span>{phase.title}</li>)}
-              </ol>
-            </aside>
+            <div className="hero-media">
+              <Image
+                className="hero-image"
+                src="/medical-hero-printed-forms.webp"
+                alt="Three black printed forms with ribbed, mesh, and honeycomb surfaces"
+                width={900}
+                height={560}
+                sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 1240px) 43vw, 510px"
+                preload
+              />
+              <aside className="hero-panel" aria-label="Development stages">
+                <p className="panel-label">Development path</p>
+                <ol>
+                  {phases.map((phase) => <li key={phase.number}><span>{phase.number}</span>{phase.title}</li>)}
+                </ol>
+              </aside>
+            </div>
           </div>
         </section>
         <section className="section light" id="development" aria-labelledby="stages-title">

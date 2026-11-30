@@ -35,18 +35,20 @@ nav a:not(.button):hover { text-decoration: underline; text-underline-offset: .2
 .button-outline { border-color: #98a5ad; color: white; }
 .button-outline:hover { border-color: white; background: #252f38; }
 .hero { padding: clamp(3rem, 8vw, 7rem) 0; }
-.hero-layout { display: grid; grid-template-columns: minmax(0, 1.58fr) minmax(15rem, .85fr); align-items: center; gap: clamp(2rem, 7vw, 7rem); }
+.hero-layout { display: grid; grid-template-columns: minmax(0, 1.22fr) minmax(0, 1fr); align-items: center; gap: clamp(1.75rem, 4vw, 4.5rem); }
 .eyebrow, .panel-label, .stage-num { font-family: var(--font-barlow), var(--font-inter), system-ui, sans-serif; font-weight: 700; font-size: .94rem; line-height: 1.22; letter-spacing: .12em; text-transform: uppercase; }
 .eyebrow { margin: 0 0 1rem; color: #4a545a; }
 .hero .eyebrow, .closer .eyebrow, .hero-panel li span { color: #ff9d57; }
 .lead { margin: 1.25rem 0 1.65rem; max-width: 46ch; font-size: clamp(1.05rem, 2vw, 1.25rem); color: #d7e0e5; }
 .actions { display: flex; gap: .75rem; flex-wrap: wrap; }
 .intake-note { margin: .9rem 0 0; max-width: 56ch; color: #c4cdd4; font-size: .86rem; }
-.hero-panel { border: 1px solid #49535b; border-top: 3px solid var(--accent); padding: clamp(1.15rem, 3vw, 2.3rem); background-color: #16202a; background-image: linear-gradient(#aab3c012 1px, transparent 1px), linear-gradient(90deg, #aab3c012 1px, transparent 1px); background-size: 24px 24px; }
-.panel-label { margin: 0 0 .65rem; }
-.hero-panel ol { list-style: none; margin: 0; padding: 0; }
-.hero-panel li { display: flex; gap: .9rem; align-items: baseline; padding: .85rem 0; border-top: 1px solid #53606e; font-size: clamp(1.025rem, 2.2vw, 1.65rem); font-weight: 630; }
-.hero-panel li span { font-family: var(--font-barlow), sans-serif; font-size: .95rem; }
+.hero-media { min-width: 0; background: #16202a; border: 1px solid #49535b; border-top: 3px solid var(--accent); }
+.hero-image { display: block; width: 100%; height: auto; }
+.hero-panel { padding: .85rem 1rem; }
+.panel-label { margin: 0 0 .5rem; font-size: .8rem; }
+.hero-panel ol { display: flex; flex-wrap: wrap; column-gap: 1.05rem; row-gap: .32rem; list-style: none; margin: 0; padding: 0; }
+.hero-panel li { display: flex; gap: .35rem; align-items: baseline; font-size: .87rem; font-weight: 630; }
+.hero-panel li span { font-family: var(--font-barlow), sans-serif; font-size: .85rem; }
 .section { padding: clamp(3.3rem, 7vw, 6.85rem) 0; }
 .light { color: var(--ink); }
 .stage-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }

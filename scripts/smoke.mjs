@@ -13,7 +13,12 @@ for (const [path, method] of [["/api/contact", "GET"], ["/api/contact", "POST"],
   const res = await fetch(new URL(path, base), { method, redirect: "manual" });
   assert.equal(res.status, 404, `${method} ${path}`);
 }
+assert.match(page, /alt="Three black printed forms with ribbed, mesh, and honeycomb surfaces"/);
+assert.doesNotMatch(page, /\/staging\/3510\//);
+const hero = await fetch(new URL("/medical-hero-printed-forms.webp", base));
+assert.equal(hero.status, 200);
+assert.match(hero.headers.get("content-type") || "", /image\/webp/);
 const social = await fetch(new URL("/medical-social.png", base));
 assert.equal(social.status, 200);
 assert.match(social.headers.get("content-type") || "", /image\/png/);
-console.log("Verified landing content, safe contact link, retired endpoints, and social image");
+console.log("Verified landing content, safe contact link, retired endpoints, local hero image, and social image");
