@@ -22,20 +22,20 @@ const SITE_URL = "https://adv3d-productdev-funnel.vercel.app";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: "Medical Device Prototyping & Short-Run Production | Advanc3D",
+  title: "Medical Device Prototyping & Short-Run Production | Advanced 3D",
   description:
-    "Advanc3D helps medical device startups and engineering teams iterate faster — 24hr quotes, 3–7 day builds, no MOQ, biocompatible materials. Book a discovery call.",
+    "Advanced 3D produces medical device prototypes and pilot builds in Kinston, NC. Share a design brief or CAD file for a project quote.",
   openGraph: {
     type: "website",
     url: SITE_URL,
-    title: "From CAD File to Functional Prototype — Without the 6-Week Wait.",
+    title: "3D printing for medical device prototypes and pilot builds",
     description:
       "Design collaboration, material flexibility, and short-run production for medical device teams.",
-    siteName: "Advanc3D",
+    siteName: "Advanced 3D",
   },
   twitter: {
     card: "summary_large_image",
-    title: "From CAD File to Functional Prototype — Without the 6-Week Wait.",
+    title: "3D printing for medical device prototypes and pilot builds",
     description:
       "Design collaboration, material flexibility, and short-run production for medical device teams.",
   },

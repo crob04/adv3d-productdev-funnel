@@ -13,22 +13,22 @@ const STEPS = [
   },
   {
     n: "02",
-    title: "Review and Response Within 24 Hours",
-    body: "DFM feedback, material recommendation, lead time, and quote. No black-box pricing.",
+    title: "Review the design and quote",
+    body: "We’ll review fit, material, and the target delivery date before quoting.",
     /* Replace with: team reviewing on-screen design */
     imageLabel: "Process Step 2 \u2014 Team Review",
   },
   {
     n: "03",
     title: "Approve and We Build",
-    body: "Production runs in 3\u20137 business days. Progress updates provided \u2014 not silence.",
-    /* Replace with: HP MJF / SLA machine running */
+    body: "We’ll confirm the schedule before starting the build.",
+    /* Replace with: HP MJF machine running */
     imageLabel: "Process Step 3 \u2014 Machine Running",
   },
   {
     n: "04",
     title: "Parts Arrive Ready for Testing",
-    body: "Post-processed, finished, and documented. Ready for bench testing, clinical validation, or investor demonstration.",
+    body: "We finish and deliver the parts to the agreed scope for your next fit check or bench test.",
     /* Replace with: finished part in output tray */
     imageLabel: "Process Step 4 \u2014 Finished Part",
   },

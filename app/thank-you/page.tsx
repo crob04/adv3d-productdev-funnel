@@ -2,7 +2,7 @@ import Link from "next/link";
 import { CheckCircle2 } from "lucide-react";
 
 export const metadata = {
-  title: "Thank you — Advanc3D",
+  title: "Thank you — Advanced 3D",
 };
 
 export default function ThankYouPage() {
@@ -13,7 +13,7 @@ export default function ThankYouPage() {
         We&rsquo;ll be in touch.
       </h1>
       <p className="mt-4 max-w-md text-base text-brand-text">
-        Thanks for reaching out. The Advanc3D team will follow up within one business day with next steps for your project.
+        Thanks for reaching out. The Advanced 3D team will review your request and follow up with next steps for your project.
       </p>
       <Link href="/" className="mt-8 inline-flex h-11 items-center justify-center rounded-full border border-brand-white/30 px-6 text-sm font-semibold text-brand-white transition-colors hover:border-brand-white hover:bg-brand-white/5">
         Back to home

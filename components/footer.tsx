@@ -12,7 +12,7 @@ export function Footer() {
       <div className="mx-auto max-w-6xl px-6 py-12">
         <div className="grid gap-10 md:grid-cols-3 md:items-start">
           <div>
-            <Link href="/" className="text-xl font-bold tracking-tight text-brand-white" style={{ fontFamily: "var(--font-syne)" }}>Advanc3D</Link>
+            <Link href="https://advanc3dinc.com/" className="text-xl font-bold tracking-tight text-brand-white" style={{ fontFamily: "var(--font-syne)" }}>Advanced 3D</Link>
             <p className="mt-2 max-w-xs text-sm leading-relaxed text-brand-text">Additive manufacturing for teams that move fast.</p>
           </div>
           <nav aria-label="Footer navigation">

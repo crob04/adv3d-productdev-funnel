@@ -11,7 +11,7 @@ export function CtaBottom() {
       <div className="mx-auto max-w-6xl px-6">
         <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, margin: "-80px" }} transition={{ duration: 0.4 }} className="text-center">
           <h2 className="mx-auto max-w-3xl text-3xl font-bold leading-tight tracking-tight text-brand-white sm:text-4xl" style={{ fontFamily: "var(--font-syne)" }}>
-            Your Next Iteration Shouldn&rsquo;t Take 6 Weeks.
+            Tell us what you need for the next build
           </h2>
           <p className="mx-auto mt-4 max-w-2xl text-base text-brand-text">
             Tell us what you&rsquo;re building. We&rsquo;ll tell you what&rsquo;s possible &mdash; and when we can have it in your hands.
@@ -33,7 +33,7 @@ export function CtaBottom() {
           <div className="mx-auto max-w-3xl">
             <ImagePlaceholder label="CTA — Wearable Device on Desk" aspect="16/6" className="mb-6" />
             <p className="text-center text-xs uppercase tracking-[0.2em] text-brand-text/80">
-              US-based &middot; HP MJF + SLA + FDM + TPU &middot; NDA-ready &middot; Short-run &amp; pilot production &middot; Biocompatible materials available
+              Kinston, NC &middot; HP MJF, SLS, and FDM &middot; Short-run and pilot production
             </p>
           </div>
         </motion.div>

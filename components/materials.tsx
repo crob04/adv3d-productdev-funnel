@@ -14,23 +14,15 @@ const MATERIALS = [
   {
     name: "TPU",
     use: "Soft interfaces, gaskets, liners",
-    property: "Shore A 85–95, flexible",
+    property: "Confirm available hardness and grade",
     /* Replace with: TPU sample at shore A hardness */
     imageLabel: "TPU — Calibrated Shore Hardness",
   },
   {
-    name: "SLA Resin",
-    use: "Fine-detail validation models",
-    property: "High resolution, smooth surface",
-    /* Replace with: SLA resin fine-detail model */
-    imageLabel: "SLA Resin — Fine-Detail Model",
-  },
-  {
-    name: "Biocompatible Resin",
-    use: "Patient-contact applications",
-    property: "ISO 10993 compatible",
-    /* Replace with: biocompatible resin sample */
-    imageLabel: "Biocompatible Resin Sample",
+    name: "FDM thermoplastics",
+    use: "Fit models, fixtures, and assembly aids",
+    property: "Confirm grade and build orientation",
+    imageLabel: "Filament-printed fit model",
   },
 ];
 
@@ -51,11 +43,11 @@ export function Materials() {
             className="max-w-3xl text-3xl font-bold leading-tight tracking-tight text-brand-white sm:text-4xl"
             style={{ fontFamily: "var(--font-syne)" }}
           >
-            Material Matched to Function &mdash; Not to What&rsquo;s Loaded in the Machine.
+            Choose a material for what the part needs to do
           </h2>
         </motion.div>
 
-        <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {MATERIALS.map((m, i) => (
             <motion.div
               key={m.name}

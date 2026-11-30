@@ -12,12 +12,12 @@ const CARDS = [
   {
     icon: Layers,
     title: "The Right Material for What the Part Has to Do.",
-    body: "HP MJF nylon for structural load. TPU at calibrated shore hardness for soft interfaces. SLA resin for fine-detail validation. Biocompatible-grade materials for patient-contact applications.",
+    body: "Discuss PA12 for rigid parts and TPU for flexible interfaces. For patient-contact work, tell us the intended use and documentation requirements.",
   },
   {
     icon: Zap,
-    title: "One Prototype or Fifty Pilot Units \u2014 Same Workflow.",
-    body: "No minimum order. No gated quote process. When you\u2019re ready to scale, we scale with you.",
+    title: "Scope a prototype or pilot batch",
+    body: "Tell us the quantity and what you need to validate. We’ll discuss how to move from a fit check to a pilot build.",
   },
 ];
 

@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import Link from "next/link";
+import Image from "next/image";
 import { Menu, X } from "lucide-react";
 import { cn } from "@/lib/utils";
 
@@ -32,14 +32,9 @@ export function Navbar() {
       )}
     >
       <nav className="mx-auto flex h-16 max-w-6xl items-center justify-between px-6">
-        <Link
-          href="/"
-          aria-label="Advanc3D home"
-          className="text-lg font-bold tracking-tight text-brand-white"
-          style={{ fontFamily: "var(--font-syne)" }}
-        >
-          Advanc3D
-        </Link>
+        <a href="https://advanc3dinc.com/" aria-label="Advanced 3D main website">
+          <Image src="/advanced-3d-logo.png" width={700} height={132} alt="Advanced 3D" className="h-auto w-36 sm:w-44" />
+        </a>
 
         {/* Desktop nav */}
         <ul className="hidden items-center gap-8 md:flex">

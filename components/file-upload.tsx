@@ -66,7 +66,7 @@ export function FileUpload() {
         <CheckCircle2 className="mb-3 h-10 w-10 text-brand-accent" aria-hidden />
         <h3 className="text-lg font-semibold text-brand-white">Files received.</h3>
         <p className="mt-2 max-w-sm text-sm text-brand-text">
-          You&rsquo;ll get a quote with material recommendations and lead time within 24 hours.
+          We&rsquo;ll review the files and follow up about materials, pricing, and timing.
         </p>
         <button type="button" onClick={() => { setSubmitted(false); setFiles([]); }} className="mt-5 text-sm font-medium text-brand-accent underline-offset-4 hover:underline">
           Upload more files
@@ -107,7 +107,7 @@ export function FileUpload() {
       {error && <p className="rounded-md border border-brand-accent/40 bg-brand-accent/10 px-3 py-2 text-xs text-brand-accent">{error}</p>}
 
       <button type="button" onClick={handleSubmit} disabled={submitting} className="mt-2 inline-flex h-12 items-center justify-center rounded-full border border-brand-white/30 px-8 text-base font-semibold text-brand-white transition-colors hover:border-brand-white hover:bg-brand-white/5 disabled:opacity-60">
-        {submitting ? (<><Loader2 className="mr-2 h-4 w-4 animate-spin" />Submitting&hellip;</>) : ("Submit for 24hr Quote")}
+        {submitting ? (<><Loader2 className="mr-2 h-4 w-4 animate-spin" />Submitting&hellip;</>) : ("Request a quote")}
       </button>
     </div>
   );
