@@ -9,8 +9,8 @@ const archivo = Archivo({ variable: "--font-archivo", subsets: ["latin"], displa
 const barlow = Barlow_Semi_Condensed({ variable: "--font-barlow", subsets: ["latin"], weight: ["500", "600", "700"], display: "swap" });
 
 const site = new URL("https://product-dev.advanc3dinc.com/");
-const title = "Medical Device Prototyping & Pilot Builds | Advanced 3D";
-const description = "Advanced 3D makes medical device prototypes and pilot builds in Kinston, NC. Discuss fit checks, bench testing, and your next build.";
+const title = "Medical Device Prototyping in North Carolina | Advanced 3D";
+const description = "3D printed medical device prototypes, anatomical models, and pilot builds made in Kinston, North Carolina. Bring a sketch or CAD model for fit checks and bench testing.";
 const isPreview = process.env.VERCEL_ENV === "preview";
 
 export const metadata: Metadata = {

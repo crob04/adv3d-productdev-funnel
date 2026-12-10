@@ -30,9 +30,9 @@ export default function HomePage() {
         <section className="hero" aria-labelledby="page-title">
           <div className="shell hero-layout">
             <div>
-              <p className="eyebrow">Kinston, North Carolina / Medical product development</p>
+              <p className="eyebrow">Medical device prototyping / Kinston, North Carolina</p>
               <h1 id="page-title">3D printing for medical device prototypes and pilot builds</h1>
-              <p className="lead">Advanced 3D helps device teams turn a sketch or CAD model into parts for fit checks, bench testing, and pilot builds.</p>
+              <p className="lead">Advanced 3D helps device teams turn a sketch or CAD model into 3D printed parts for fit checks, bench testing, and pilot builds, using HP Multi Jet Fusion, SLS, and filament printing.</p>
               <div className="actions">
                 <a className="button button-accent" href={contact}>Discuss a development project <span aria-hidden="true">↗</span></a>
                 <a className="button button-outline" href="#development">Find your stage</a>
@@ -77,8 +77,8 @@ export default function HomePage() {
           <div className="shell model-grid">
             <div>
               <p className="eyebrow">Biomedical application</p>
-              <h2 id="model-title">Anatomical models for planning and education.</h2>
-              <p className="body-text">A physical model can help teams discuss complex anatomy. Using different colors for bone and vessels makes the structures easier to distinguish.</p>
+              <h2 id="model-title">3D printed anatomical models for planning and education.</h2>
+              <p className="body-text">A physical model can help teams discuss complex anatomy. Full-color printing can show bone and vessels in different colors, which makes the structures easier to distinguish.</p>
             </div>
             <figure className="model-figure">
               <Image
